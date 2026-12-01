@@ -1,0 +1,4 @@
+"Reference","Qty","Value","BOM_ID","Spec","Status"
+"J1","1","EOG_CH1_IN","EOG-01","2-pin differential electrode input","Verify"
+"J2","1","MCU_BLE_HDR","BLE-01","2-pin differential","Verify"
+"J3","1","PWR_3V3_IN","PWR-01","2-pin differential","Verify"

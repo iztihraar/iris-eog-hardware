@@ -187,6 +187,58 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 44.45 39.37)
+		(uuid "27248226-9495-4de3-84f9-32793c8b60ad")
+	)
+	(no_connect
+		(at 44.45 41.91)
+		(uuid "7ee4d7b7-94bc-4b83-b245-766ab1ce49b3")
+	)
+	(no_connect
+		(at 33.02 53.34)
+		(uuid "f85d11bb-c553-4029-ba66-169055d57ab6")
+	)
+	(wire
+		(pts
+			(xy 31.75 49.53) (xy 31.75 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fecf715-7a38-4716-9e53-75a7e42168e7")
+	)
+	(wire
+		(pts
+			(xy 40.64 41.91) (xy 44.45 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4c20a43-64b0-4f83-a614-644838372857")
+	)
+	(wire
+		(pts
+			(xy 40.64 39.37) (xy 44.45 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4c01059-6651-4f78-ab57-d359dfbd436f")
+	)
+	(wire
+		(pts
+			(xy 31.75 53.34) (xy 33.02 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0cbdc45-90e7-4c32-aaec-f5ef5a56d1d1")
+	)
 	(hierarchical_label "EOG_SIG_1"
 		(shape passive)
 		(at 31.75 49.53 0)
@@ -230,7 +282,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 35.56 39.37 0)
 			(hide yes)
 			(show_name no)
